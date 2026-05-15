@@ -1,0 +1,64 @@
+body {
+    margin: 0;
+    background-color: black;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+  }
+  
+  .card {
+    background-color: yellow;
+    width: 280px;
+    padding: 16px;
+    border-radius: 20px;
+    text-align: center;
+  }
+  
+  .card img {
+    width: 100%;
+    border-radius: 14px;
+  }
+  
+  .card h3 {
+    margin: 12px 0 8px;
+    text-align: left;
+  }
+  
+  .card p {
+    font-size: 14px;
+    text-align: left;
+  }
+  
+  .tags {
+    display: flex;
+    justify-content: center;
+    gap: 8px;
+    margin: 10px 0;
+  }
+  
+  .tags span {
+    background-color: rgb(48, 147, 94);
+    color:black;
+    padding: 4px 8px;
+    border-radius: 12px;
+    font-size: 12px;
+  }
+  
+  button {
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    background-color: black;
+    color: yellow;
+    cursor: pointer;
+  }
+
+ .card .copyright {
+    font-size: 11px;
+    margin-top: 10px;
+    text-align: center;
+  }
+  
+  /* الاتنين واحد سؤال ديف او ارتكل*/ 

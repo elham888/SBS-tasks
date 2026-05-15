@@ -1,0 +1,106 @@
+.parent {
+    display: flex;
+    justify-content: space-evenly;
+    padding: 20px;
+    background-color: red;
+    flex-wrap: wrap;
+  }
+  
+  .childone {
+    width: 80px;
+    height: 80px;
+    background: lightblue;
+  }
+  
+  .child2 {
+    width: 80px;
+    height: 80px;
+    background: lightgreen;
+  }
+  
+  .child3 {
+    width: 80px;
+    height: 80px;
+    background: lightcoral;
+    position: relative;
+  }
+
+  .child4 {
+    width: 80px;
+    height: 80px;
+    background: orange;
+  }
+
+  .child5{
+    width: 80px;
+    height: 80px;
+    background: rgb(56, 27, 202);
+    position: fixed;
+
+  }
+
+
+ 
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*
+.body{
+    display: flex;
+    justify-content: center;
+}
+
+.scrooling{
+ 
+     width: 250px;
+     height: 250px;
+     background-color: antiquewhite;
+     overflow: auto;
+     
+
+}
+.scrooling h3{
+
+    font-size: 25px;
+    text-align: center;
+}
+
+.scrooling butten{
+
+    width: 100%;
+    padding: 8px;
+    border: none;
+    border-radius: 20px;
+    background-color: black;
+    color: yellow;
+    cursor: pointer;
+    margin: 30px;
+}
+
+*/
+
+
+
+
+    /*
+
+.img {
+    background-image: linear-gradient(rgb(255, 255, 255),rgb(178, 99, 99));
+    
+    background-size: cover;     
+    background-position: center; 
+    width: 100%;                
+    height: 500px;            
+}
+* /
